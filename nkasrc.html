@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Information about a research study on access, awareness and adoption of Generative AI in higher education in Nanded district, Maharashtra.">
+  <meta name="theme-color" content="#173b57">
+  <title>Research Information | Generative AI in Higher Education – Nanded</title>
+  <style>
+    :root {
+      --navy: #173b57;
+      --blue: #28658a;
+      --teal: #247c78;
+      --ink: #243443;
+      --muted: #607080;
+      --paper: #ffffff;
+      --wash: #f3f7fa;
+      --line: #dce5eb;
+      --soft-blue: #eaf2f7;
+      --soft-teal: #eaf5f3;
+      --shadow: 0 12px 32px rgba(23, 59, 87, .08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--blue); }
+    a:focus-visible, .button:focus-visible {
+      outline: 3px solid #e2a93b;
+      outline-offset: 3px;
+    }
+    .page-shell { min-height: 100vh; }
+    .flyer-header {
+      display: block;
+      width: min(100%, 1500px);
+      height: auto;
+      margin: 0 auto;
+      background: #fff;
+    }
+    .container {
+      width: min(100% - 40px, 1020px);
+      margin-inline: auto;
+    }
+    header.hero {
+      background: linear-gradient(130deg, #173b57 0%, #225d78 65%, #247c78 100%);
+      color: #fff;
+      padding: 64px 0 58px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 11px;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px;
+      color: #e8f2f7;
+      font-size: .78rem;
+      font-weight: 650;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 850px;
+      margin: 20px auto 14px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.13;
+      letter-spacing: -.035em;
+    }
+    .hero-subtitle {
+      max-width: 800px;
+      margin: 0 auto;
+      color: #e3edf2;
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      line-height: 1.5;
+    }
+    main { padding: 34px 0 58px; }
+    .intro-card, .section-card, .participation-card, .contact-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .intro-card {
+      margin-top: -2px;
+      padding: 25px 28px;
+      border-left: 5px solid var(--teal);
+    }
+    .intro-card p { margin: 0; font-size: 1.06rem; }
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(250px, .68fr);
+      gap: 22px;
+      margin-top: 24px;
+      align-items: start;
+    }
+    .main-column, .side-column { display: grid; gap: 22px; }
+    .section-card { padding: 26px 28px; }
+    .section-kicker {
+      margin: 0 0 5px;
+      color: var(--teal);
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 0 0 14px;
+      color: var(--navy);
+      font-size: 1.45rem;
+      line-height: 1.25;
+    }
+    h3 {
+      margin: 0 0 7px;
+      color: var(--navy);
+      font-size: 1.02rem;
+    }
+    p { margin: 0 0 13px; }
+    p:last-child { margin-bottom: 0; }
+    .focus-list, .plain-list {
+      margin: 12px 0 0;
+      padding-left: 1.25rem;
+    }
+    .focus-list li, .plain-list li { padding: 3px 0; }
+    .focus-list li::marker { color: var(--teal); }
+    .context-note {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--soft-blue);
+      color: #29475b;
+      font-size: .94rem;
+    }
+    .side-card {
+      padding: 23px;
+      border-radius: var(--radius);
+      background: var(--soft-blue);
+      border: 1px solid #d8e6ee;
+    }
+    .side-card.teal { background: var(--soft-teal); border-color: #d3e9e5; }
+    .side-card p { font-size: .95rem; }
+    .audience-with-icon { display: flex; align-items: flex-start; gap: 14px; }
+    .audience-icon { width: 62px; height: 54px; object-fit: contain; flex: 0 0 auto; }
+    .survey-icon { display: block; width: 66px; height: 54px; object-fit: contain; margin-bottom: 10px; }
+    .audience-item {
+      padding: 14px 0;
+      border-top: 1px solid rgba(23,59,87,.12);
+    }
+    .audience-item:first-of-type { border-top: 0; padding-top: 5px; }
+    .audience-item:last-child { padding-bottom: 0; }
+    .participation-card {
+      margin-top: 24px;
+      padding: 28px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .step {
+      padding: 17px;
+      border-radius: 13px;
+      background: var(--wash);
+    }
+    .step-number {
+      display: inline-grid;
+      place-items: center;
+      width: 29px;
+      height: 29px;
+      margin-bottom: 9px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: white;
+      font-size: .85rem;
+      font-weight: 700;
+    }
+    .step p { color: var(--muted); font-size: .91rem; }
+    .assurance-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 17px;
+    }
+    .assurance {
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+    }
+    .assurance p { color: var(--muted); font-size: .92rem; }
+    .quote {
+      margin-top: 18px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--teal);
+      border-radius: 0 12px 12px 0;
+      background: var(--soft-teal);
+      color: #244c4a;
+      font-weight: 550;
+    }
+    .survey-section {
+      margin-top: 24px;
+      padding: 30px;
+      border-radius: var(--radius);
+      color: white;
+      background: var(--navy);
+    }
+    .survey-section h2 { color: white; }
+    .survey-section > p { color: #dce8ee; max-width: 720px; }
+    .survey-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .survey-option {
+      padding: 20px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.09);
+      border: 1px solid rgba(255,255,255,.2);
+    }
+    .survey-option h3 { color: white; }
+    .survey-option p { color: #dce8ee; font-size: .92rem; }
+    .button {
+      display: inline-block;
+      margin-top: 7px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: white;
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .15s ease, background .15s ease;
+    }
+    .button:hover { background: #eaf2f7; transform: translateY(-1px); }
+    .button.disabled {
+      opacity: .72;
+      cursor: default;
+      pointer-events: none;
+    }
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      margin-top: 24px;
+      padding: 26px 28px;
+    }
+    .contact-details { color: var(--muted); font-size: .94rem; }
+    .contact-details strong { color: var(--ink); }
+    .small-note { color: var(--muted); font-size: .85rem; }
+    footer {
+      padding: 23px 20px;
+      background: #102d43;
+      color: #cbd9e2;
+      text-align: center;
+      font-size: .84rem;
+    }
+    footer p { margin: 3px 0; }
+    @media (max-width: 760px) {
+      header.hero { padding: 48px 0 43px; }
+      .content-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .step { display: grid; grid-template-columns: 35px 1fr; column-gap: 10px; }
+      .step-number { grid-row: span 2; }
+      .step h3 { align-self: end; }
+      .step p { grid-column: 2; }
+      .contact-card { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .container { width: min(100% - 28px, 1020px); }
+      header.hero { padding: 40px 0 36px; }
+      main { padding: 22px 0 40px; }
+      .intro-card, .section-card, .participation-card, .contact-card { padding: 21px; }
+      .survey-section { padding: 23px 20px; }
+      .survey-options, .assurance-grid { grid-template-columns: 1fr; }
+      h2 { font-size: 1.3rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <img class="flyer-header" src="nkasrc-assets/header.png" alt="NKASRC Fellowship – Narhar Kurundkar Advanced Studies and Research Centre, Nanded" />
+
+    <header class="hero">
+      <div class="container">
+        <span class="eyebrow">Research Information</span>
+        <h1>Generative AI Tools for Higher Education in Nanded District, Maharashtra</h1>
+        <p class="hero-subtitle">
+          A Study Of Its Access, Adoption and Awareness, Its Pedagogical Impact
+          and Effect on Educational Equity.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="intro-card" aria-label="About this research">
+        <p>
+          Generative Artificial Intelligence (AI) tools are beginning to influence
+          how information is accessed, knowledge is created, and teaching and
+          learning take place. This study seeks to understand how these tools are
+          reaching higher education in Nanded district, how teachers and students
+          are engaging with them, and what this may mean for educational practices
+          and equity.
+        </p>
+      </section>
+
+      <div class="content-grid">
+        <div class="main-column">
+          <section class="section-card" id="about">
+            <p class="section-kicker">01 / About the study</p>
+            <h2>Why is this research being conducted?</h2>
+            <p>
+              Generative AI applications, such as conversational AI assistants and
+              AI-enabled content creation tools, have introduced new possibilities
+              for teaching, learning and academic work. However, access to these
+              technologies, awareness of their capabilities, and the ability to use
+              them meaningfully may vary across individuals and institutions.
+            </p>
+            <p>
+              This research will examine the current situation in higher education
+              institutions in Nanded district. It will consider both the potential
+              benefits of Generative AI and the practical, educational and
+              socio-economic challenges that may influence its use.
+            </p>
+          </section>
+
+          <section class="section-card" id="focus">
+            <p class="section-kicker">02 / Research focus</p>
+            <h2>What are we investigating?</h2>
+            <ul class="focus-list">
+              <li><strong>Access:</strong> Availability of devices, internet connectivity and AI tools.</li>
+              <li><strong>Awareness:</strong> Familiarity with Generative AI and understanding of its capabilities and limitations.</li>
+              <li><strong>Adoption:</strong> How, why and how frequently teachers and students use these tools.</li>
+              <li><strong>Teaching and learning:</strong> Perceived influence on teaching practices, learning behaviours and academic work.</li>
+              <li><strong>Educational equity:</strong> Whether differences in access, resources and digital capabilities create new opportunities or disadvantages.</li>
+              <li><strong>Institutional readiness:</strong> Institutional awareness, support, policies and preparedness for the responsible use of AI.</li>
+            </ul>
+            <div class="context-note">
+              The study pays particular attention to the local higher education
+              context, including the experiences of learners and educators in
+              semi-urban and socio-economically diverse settings.
+            </div>
+          </section>
+        </div>
+
+        <aside class="side-column">
+          <section class="side-card">
+            <p class="section-kicker">03 / Who can participate?</p>
+            <h2>Whose perspectives matter?</h2>
+            <div class="audience-item audience-with-icon">
+              <img class="audience-icon" src="nkasrc-assets/teachers.png" alt="Illustration representing people" />
+              <div><h3>Teachers</h3>
+              <p>Teaching faculty and educators associated with higher education institutions in Nanded district.</p></div>
+            </div>
+            <div class="audience-item audience-with-icon">
+              <img class="audience-icon" src="nkasrc-assets/students.png" alt="Illustration of an open book" />
+              <div><h3>Students</h3>
+              <p>Students enrolled in higher education institutions in Nanded district.</p></div>
+            </div>
+          </section>
+
+          <section class="side-card teal">
+            <p class="section-kicker">A balanced perspective</p>
+            <h2>Not a test of AI knowledge</h2>
+            <p>
+              You do not need to be an experienced user of Generative AI to
+              participate. Experiences of people who have never used these tools
+              are also important to the study.
+            </p>
+          </section>
+        </aside>
+      </div>
+
+      <section class="participation-card" id="participation">
+        <p class="section-kicker">04 / Participation</p>
+        <h2>What will participation involve?</h2>
+        <p>
+          Participants will be invited to complete a structured online
+          questionnaire. It includes questions about access to digital
+          technologies, awareness and use of Generative AI, and perceptions of its
+          role in higher education. Some questions invite participants to share
+          their views in their own words.
+        </p>
+        <div class="steps">
+          <div class="step">
+            <span class="step-number">1</span>
+            <h3>Choose your questionnaire</h3>
+            <p>Select the questionnaire intended for teachers or students.</p>
+          </div>
+          <div class="step">
+            <span class="step-number">2</span>
+            <h3>Read the information</h3>
+            <p>Review the participant information and consent statement provided before the questionnaire.</p>
+          </div>
+          <div class="step">
+            <span class="step-number">3</span>
+            <h3>Share your responses</h3>
+            <p>Answer the questions based on your own experience and understanding.</p>
+          </div>
+        </div>
+        <p class="small-note" style="margin-top:16px;">
+          The estimated time required to complete each questionnaire will be
+          indicated on the respective form.
+        </p>
+      </section>
+
+      <section class="section-card" style="margin-top:24px;" id="ethics">
+        <p class="section-kicker">05 / Privacy and participation</p>
+        <h2>Your participation and your responses</h2>
+        <div class="assurance-grid">
+          <div class="assurance">
+            <h3>Voluntary participation</h3>
+            <p>
+              Taking part in this study is voluntary. You may choose not to
+              participate. Please read the information and consent statement
+              before deciding.
+            </p>
+          </div>
+          <div class="assurance">
+            <h3>Confidentiality</h3>
+            <p>
+              Responses will be handled confidentially and used for the purposes
+              of this academic research. Further details about data handling will
+              be provided in the questionnaire.
+            </p>
+          </div>
+          <div class="assurance">
+            <h3>No right or wrong answers</h3>
+            <p>
+              The study is interested in your genuine experiences and opinions.
+              There is no expectation that you should already know about or use
+              Generative AI.
+            </p>
+          </div>
+          <div class="assurance">
+            <h3>Use of the findings</h3>
+            <p>
+              The responses will contribute to an understanding of the access,
+              adoption and implications of Generative AI in the local higher
+              education context.
+            </p>
+          </div>
+        </div>
+        <div class="quote">
+          This research does not seek to promote or discourage the use of
+          Generative AI. It aims to understand how these technologies are being
+          accessed, adopted and experienced within higher education, and the
+          opportunities and challenges they present.
+        </div>
+      </section>
+
+      <section class="survey-section" id="questionnaires">
+        <p class="section-kicker" style="color:#a9d9d3;">06 / Take part in the study</p>
+        <h2>Choose the appropriate questionnaire</h2>
+        <p>
+          If you are eligible and wish to participate, select the questionnaire
+          that applies to you. Please read the participant information and consent
+          statement on the form before proceeding.
+        </p>
+        <div class="survey-options">
+          <div class="survey-option">
+            <img class="survey-icon" src="nkasrc-assets/teachers.png" alt="" />
+            <h3>For Teachers</h3>
+            <p>
+              For teaching faculty and educators in higher education institutions
+              in Nanded district.
+            </p>
+            <a class="button" href="https://forms.gle/TzqXBMhbJ8KH8xPa6" target="_blank" rel="noopener noreferrer">Open teacher questionnaire</a>
+          </div>
+          <div class="survey-option">
+            <img class="survey-icon" src="nkasrc-assets/students.png" alt="" />
+            <h3>For Students</h3>
+            <p>
+              For students enrolled in higher education institutions in Nanded
+              district.
+            </p>
+            <a class="button" href="https://forms.gle/9LzDHNXEsncMmbhFA" target="_blank" rel="noopener noreferrer">Open student questionnaire</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-card" id="contact">
+        <div>
+          <p class="section-kicker">07 / Researcher</p>
+          <h2>About the researcher</h2>
+          <h3>Malhar Lathkar</h3>
+          <p class="contact-details">Researcher – NKASRC Fellowship</p>
+          <p class="contact-details"><strong>Mobile:</strong> <a href="tel:+919764135408">+91 97641 35408</a></p>
+          <p class="contact-details"><strong>Email:</strong> <a href="mailto:mlathkar@gmail.com">mlathkar@gmail.com</a></p>
+          <p class="contact-details"><strong>Website:</strong> <a href="https://lathkar.github.io/" target="_blank" rel="noopener noreferrer">https://lathkar.github.io</a></p>
+        </div>
+        <div>
+          <p class="section-kicker">Questions or clarification?</p>
+          <p>
+            If you would like further information about the study or have
+            questions before participating, please use the researcher's contact
+            details.
+          </p>
+          <p class="small-note">
+            Please do not include personal or sensitive information in general
+            enquiries.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Generative AI Tools for Higher Education in Nanded District, Maharashtra</p>
+      <p>Research information page | NKASRC Fellowship Research</p>
+    </footer>
+  </div>
+</body>
+</html>
